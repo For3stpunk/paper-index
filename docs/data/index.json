@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T16:14:40Z",
+"updated": "2026-11-29T16:09:37Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,53 @@
 }
 ],
 "days": [
+{
+"date": "2026-11-28",
+"count": 13904,
+"kinds": {
+"preprint": 2573,
+"paper": 10651,
+"thesis": 74,
+"report": 606
+},
+"sources": {
+"PhilArchive": 8291,
+"Zenodo": 5082,
+"bioRxiv": 153,
+"DataCite": 116,
+"Cambridge Open Engage": 68,
+"HAL": 33,
+"F1000 Research Ltd": 23,
+"SocArXiv": 19,
+"XSci Ltd.": 19,
+"PsyArXiv": 18,
+"Research Square": 17,
+"The Conversation Media Group Ltd": 14,
+"engrXiv": 9,
+"IACR ePrint": 6,
+"EarthArXiv": 5,
+"Knowledge Futures": 5,
+"Polygence": 4,
+"INPLASY - International Platform of Registered Systematic Re": 3,
+"GARCH Quant LLC": 2,
+"Even3": 2,
+"Front Matter": 2,
+"JMIR Publications Inc.": 2,
+"Springer Science and Business Media LLC": 2,
+"East Asia Forum": 2,
+"Real Safety AI Foundation": 2,
+"Optica Publishing Group": 1,
+"OSF Preprints": 1,
+"Mongabay": 1,
+"Authorea": 1,
+"Colorado College, Tutt Library": 1
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-11-29T15:53:08Z"
+},
 {
 "date": "2026-11-27",
 "count": 15901,
@@ -176,23 +223,23 @@
 },
 {
 "date": "2026-11-25",
-"count": 9608,
+"count": 9316,
 "kinds": {
-"preprint": 5007,
-"paper": 3508,
-"thesis": 414,
-"report": 679
+"preprint": 5049,
+"paper": 3166,
+"thesis": 425,
+"report": 676
 },
 "sources": {
-"Zenodo": 5132,
+"Zenodo": 5162,
 "arXiv": 1391,
 "Research Square": 837,
-"PhilArchive": 470,
-"HAL": 412,
-"DataCite": 360,
+"HAL": 424,
+"DataCite": 362,
 "Preprints.org": 176,
 "bioRxiv": 169,
-"openRxiv": 138,
+"openRxiv": 139,
+"PhilArchive": 122,
 "The Conversation Media Group Ltd": 88,
 "ChemRxiv": 61,
 "medRxiv": 41,
@@ -201,8 +248,9 @@
 "IACR ePrint": 28,
 "American Association for Cancer Research (AACR)": 28,
 "SocArXiv": 24,
-"PhilSci-Archive": 19,
-"Springer Science and Business Media LLC": 15,
+"PhilSci-Archive": 18,
+"Springer Science and Business Media LLC": 16,
+"F1000 Research Ltd": 14,
 "Front Matter": 13,
 "XSci Ltd.": 11,
 "JMIR Publications Inc.": 11,
@@ -213,7 +261,6 @@
 "EarthArXiv": 6,
 "Editora da Universidade de Vassouras": 6,
 "eLife Sciences Publications, Ltd": 5,
-"F1000 Research Ltd": 5,
 "INPLASY - International Platform of Registered Systematic Re": 5,
 "EcoEvoRxiv": 4,
 "Cambridge Open Engage": 4,
@@ -229,7 +276,7 @@
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-11-27T12:16:24Z"
+"generated": "2026-11-29T16:03:04Z"
 },
 {
 "date": "2026-11-24",
@@ -344,6 +391,56 @@
 "openalex_reports"
 ],
 "generated": "2026-11-27T12:40:53Z"
+},
+{
+"date": "2026-11-21",
+"count": 4621,
+"kinds": {
+"preprint": 2537,
+"paper": 1618,
+"thesis": 55,
+"report": 411
+},
+"sources": {
+"Zenodo": 3593,
+"arXiv": 682,
+"DataCite": 124,
+"HAL": 59,
+"Cambridge Open Engage": 25,
+"IACR ePrint": 19,
+"bioRxiv": 17,
+"SocArXiv": 16,
+"Polygence": 12,
+"PhilSci-Archive": 11,
+"Research Square": 11,
+"The Conversation Media Group Ltd": 8,
+"JMIR Publications Inc.": 5,
+"Shenzhen Medical Academy of Research and Translation": 4,
+"XSci Ltd.": 4,
+"PhilArchive": 3,
+"EarthArXiv": 3,
+"GARCH Quant LLC": 3,
+"Springer Science and Business Media LLC": 3,
+"Front Matter": 2,
+"Society for Artistic Research": 2,
+"Authorea": 2,
+"Florida International University": 2,
+"East Asia Forum": 2,
+"Mongabay": 1,
+"Knowledge Futures": 1,
+"Even3": 1,
+"Geological Society of America": 1,
+"UCL Press": 1,
+"ScienceOpen": 1,
+"Vilnius University Press": 1,
+"INPLASY - International Platform of Registered Systematic Re": 1,
+"CESifo": 1
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-11-29T16:09:37Z"
 },
 {
 "date": "2026-11-20",
