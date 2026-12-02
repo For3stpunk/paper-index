@@ -34,7 +34,8 @@ jobs:
           python-version: "3.12"
       - name: Collect
         env:
-          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+            OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+            CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
         run: |
           ARGS=""
           if [ -n "${{ github.event.inputs.date }}" ]; then ARGS="$ARGS --date ${{ github.event.inputs.date }}"; else ARGS="$ARGS --days-ago 1,4,8"; fi
