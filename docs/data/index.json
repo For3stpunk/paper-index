@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T09:20:11Z",
+"updated": "2026-12-04T15:58:30Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,63 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-03",
+"count": 19723,
+"kinds": {
+"preprint": 6967,
+"paper": 11750,
+"thesis": 306,
+"report": 700
+},
+"sources": {
+"Zenodo": 9181,
+"PhilArchive": 6974,
+"arXiv": 1569,
+"DataCite": 442,
+"Research Square": 396,
+"HAL": 227,
+"bioRxiv": 201,
+"Preprints.org": 157,
+"The Conversation Media Group Ltd": 91,
+"medRxiv": 68,
+"ChemRxiv": 66,
+"Authorea": 45,
+"Copernicus GmbH": 33,
+"OSF Preprints": 32,
+"American Association for Cancer Research (AACR)": 23,
+"Cambridge Open Engage": 15,
+"IACR ePrint": 14,
+"SocArXiv": 14,
+"Office of Scientific and Technical Information (OSTI)": 12,
+"PsyArXiv": 11,
+"Mongabay": 11,
+"EarthArXiv": 11,
+"eLife Sciences Publications, Ltd": 9,
+"Front Matter": 9,
+"Florida International University": 9,
+"Optica Publishing Group": 8,
+"EcoEvoRxiv": 8,
+"JMIR Publications Inc.": 8,
+"CESifo": 6,
+"Qeios Ltd": 5,
+"Springer Science and Business Media LLC": 4,
+"Microbiology Society": 4,
+"Universidad Estatal Amazónica": 4,
+"PhilSci-Archive": 3,
+"FapUNIFESP (SciELO)": 3,
+"F1000 Research Ltd": 3,
+"AARP Research": 3,
+"Karolinska Institutet": 2,
+"Cassyni": 2,
+"European Corporate Governance Institute (ECGI)": 2
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-04T15:28:27Z"
+},
 {
 "date": "2026-12-02",
 "count": 148380,
@@ -173,6 +230,63 @@
 "openalex_reports"
 ],
 "generated": "2026-12-02T03:39:22Z"
+},
+{
+"date": "2026-11-30",
+"count": 13036,
+"kinds": {
+"preprint": 7084,
+"paper": 4687,
+"thesis": 282,
+"report": 983
+},
+"sources": {
+"Zenodo": 8196,
+"arXiv": 2281,
+"Research Square": 557,
+"DataCite": 353,
+"bioRxiv": 324,
+"HAL": 263,
+"Preprints.org": 204,
+"PhilArchive": 112,
+"The Conversation Media Group Ltd": 100,
+"medRxiv": 80,
+"ChemRxiv": 76,
+"Authorea": 69,
+"PsyArXiv": 47,
+"Copernicus GmbH": 35,
+"IACR ePrint": 26,
+"XSci Ltd.": 20,
+"Florida International University": 17,
+"FapUNIFESP (SciELO)": 15,
+"SocArXiv": 14,
+"Front Matter": 13,
+"JMIR Publications Inc.": 13,
+"Universidad Estatal Amazónica": 13,
+"engrXiv": 12,
+"Cassyni": 11,
+"Microbiology Society": 9,
+"EarthArXiv": 8,
+"American Association for Cancer Research (AACR)": 8,
+"Mongabay": 7,
+"F1000 Research Ltd": 7,
+"NPG Publishing": 7,
+"Springer Science and Business Media LLC": 6,
+"Geological Society of America": 6,
+"African Export-Import Bank": 6,
+"PhilSci-Archive": 5,
+"Society for Artistic Research": 5,
+"Organisation for Economic Co-Operation and Development (OECD": 5,
+"Equality Now": 5,
+"INPLASY - International Platform of Registered Systematic Re": 5,
+"Optica Publishing Group": 4,
+"OSF Preprints": 4
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-04T15:47:04Z"
 },
 {
 "date": "2026-11-29",
@@ -335,29 +449,30 @@
 },
 {
 "date": "2026-11-26",
-"count": 8972,
+"count": 8692,
 "kinds": {
-"preprint": 4462,
-"paper": 3000,
-"thesis": 734,
-"report": 776
+"preprint": 4465,
+"paper": 3129,
+"report": 799,
+"thesis": 299
 },
 "sources": {
-"Zenodo": 4997,
-"arXiv": 1398,
-"DataCite": 733,
+"Zenodo": 5185,
+"arXiv": 1448,
 "Research Square": 555,
-"HAL": 257,
+"DataCite": 304,
+"HAL": 258,
 "Preprints.org": 194,
-"PhilArchive": 158,
 "bioRxiv": 150,
 "ChemRxiv": 94,
 "The Conversation Media Group Ltd": 72,
+"PhilArchive": 52,
 "openRxiv": 43,
 "medRxiv": 41,
 "Copernicus GmbH": 38,
 "IACR ePrint": 32,
 "Psychopharmacology Institute": 22,
+"NPG Publishing": 16,
 "Cifra Ltd – Russian Agency for Digital Standardization (RADS": 15,
 "XSci Ltd.": 13,
 "Cambridge Open Engage": 13,
@@ -370,17 +485,16 @@
 "eLife Sciences Publications, Ltd": 6,
 "Microbiology Society": 6,
 "Mongabay": 5,
+"F1000 Research Ltd": 5,
 "Even3": 5,
 "GARCH Quant LLC": 4,
 "Optica Publishing Group": 4,
 "Authorea": 4,
-"F1000 Research Ltd": 4,
 "MIT Press": 3,
 "PsyArXiv": 3,
 "Springer Science and Business Media LLC": 3,
 "CESifo": 3,
 "Shenzhen Medical Academy of Research and Translation": 2,
-"Banco de la Republica Colombia": 2,
 "SocArXiv": 2,
 "Cassyni": 2
 },
@@ -388,7 +502,7 @@
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-11-30T19:55:03Z"
+"generated": "2026-12-04T15:58:29Z"
 },
 {
 "date": "2026-11-25",
