@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T16:29:01Z",
+"updated": "2026-12-07T20:40:17Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,56 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-06",
+"count": 9951,
+"kinds": {
+"preprint": 2341,
+"paper": 6982,
+"thesis": 31,
+"report": 597
+},
+"sources": {
+"PhilArchive": 5509,
+"Zenodo": 3932,
+"DataCite": 229,
+"ChemRxiv": 42,
+"HAL": 35,
+"Research Square": 27,
+"The Conversation Media Group Ltd": 25,
+"XSci Ltd.": 21,
+"medRxiv": 20,
+"Cambridge Open Engage": 18,
+"EdArXiv": 15,
+"PsyArXiv": 10,
+"bioRxiv": 8,
+"IACR ePrint": 7,
+"engrXiv": 7,
+"CABI Publishing": 6,
+"INPLASY - International Platform of Registered Systematic Re": 6,
+"Front Matter": 5,
+"EarthArXiv": 5,
+"Shenzhen Medical Academy of Research and Translation": 4,
+"SocArXiv": 3,
+"Authorea": 3,
+"GARCH Quant LLC": 2,
+"JMIR Publications Inc.": 2,
+"CESifo": 2,
+"Society for Artistic Research": 1,
+"Polygence": 1,
+"Springer Science and Business Media LLC": 1,
+"Office of Scientific and Technical Information (OSTI)": 1,
+"WitFoo": 1,
+"East Asia Forum": 1,
+"King Abdullah Petroleum Studies and Research Center": 1,
+"FAO": 1
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-07T20:06:30Z"
+},
 {
 "date": "2026-12-05",
 "count": 8232,
@@ -160,20 +210,19 @@
 },
 {
 "date": "2026-12-03",
-"count": 19723,
+"count": 13085,
 "kinds": {
-"preprint": 6967,
-"paper": 11750,
-"thesis": 306,
-"report": 700
+"preprint": 7242,
+"paper": 4804,
+"thesis": 312,
+"report": 727
 },
 "sources": {
-"Zenodo": 9181,
-"PhilArchive": 6974,
-"arXiv": 1569,
-"DataCite": 442,
+"Zenodo": 9194,
+"arXiv": 1853,
+"DataCite": 446,
 "Research Square": 396,
-"HAL": 227,
+"HAL": 230,
 "bioRxiv": 201,
 "Preprints.org": 157,
 "The Conversation Media Group Ltd": 91,
@@ -183,6 +232,7 @@
 "Copernicus GmbH": 33,
 "OSF Preprints": 32,
 "American Association for Cancer Research (AACR)": 23,
+"PhilArchive": 19,
 "Cambridge Open Engage": 15,
 "IACR ePrint": 14,
 "SocArXiv": 14,
@@ -194,26 +244,26 @@
 "Front Matter": 9,
 "Florida International University": 9,
 "Optica Publishing Group": 8,
+"Springer Science and Business Media LLC": 8,
 "EcoEvoRxiv": 8,
 "JMIR Publications Inc.": 8,
+"Universidad Estatal Amazónica": 7,
 "CESifo": 6,
 "Qeios Ltd": 5,
-"Springer Science and Business Media LLC": 4,
 "Microbiology Society": 4,
-"Universidad Estatal Amazónica": 4,
+"F1000 Research Ltd": 4,
+"Cassyni": 4,
 "PhilSci-Archive": 3,
 "FapUNIFESP (SciELO)": 3,
-"F1000 Research Ltd": 3,
 "AARP Research": 3,
 "Karolinska Institutet": 2,
-"Cassyni": 2,
 "European Corporate Governance Institute (ECGI)": 2
 },
 "errors": [
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-04T15:28:27Z"
+"generated": "2026-12-07T20:29:55Z"
 },
 {
 "date": "2026-12-02",
@@ -389,31 +439,31 @@
 },
 {
 "date": "2026-11-29",
-"count": 7419,
+"count": 7254,
 "kinds": {
-"preprint": 3662,
-"paper": 3157,
-"thesis": 36,
-"report": 564
+"preprint": 3600,
+"thesis": 37,
+"report": 533,
+"paper": 3084
 },
 "sources": {
-"Zenodo": 5744,
-"arXiv": 1028,
-"PhilArchive": 198,
-"DataCite": 71,
+"Zenodo": 5761,
+"arXiv": 1035,
+"DataCite": 72,
 "Cambridge Open Engage": 55,
-"HAL": 44,
+"HAL": 48,
 "PsyArXiv": 44,
 "medRxiv": 43,
 "ChemRxiv": 36,
-"IACR ePrint": 25,
+"IACR ePrint": 24,
 "XSci Ltd.": 22,
 "The Conversation Media Group Ltd": 22,
 "Authorea": 16,
 "PhilSci-Archive": 7,
+"CABI Publishing": 7,
 "F1000 Research Ltd": 7,
 "EarthArXiv": 6,
-"CABI Publishing": 6,
+"NPG Publishing": 6,
 "bioRxiv": 5,
 "SocArXiv": 4,
 "Society for Artistic Research": 4,
@@ -421,7 +471,6 @@
 "JMIR Publications Inc.": 4,
 "Geological Society of America": 3,
 "Springer Science and Business Media LLC": 3,
-"NPG Publishing": 3,
 "East Asia Forum": 3,
 "INPLASY - International Platform of Registered Systematic Re": 3,
 "Real Safety AI Foundation": 3,
@@ -429,6 +478,7 @@
 "GARCH Quant LLC": 1,
 "OSF Preprints": 1,
 "EcoEvoRxiv": 1,
+"Front Matter": 1,
 "CESifo": 1,
 "FAO": 1
 },
@@ -436,7 +486,7 @@
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-03T09:06:50Z"
+"generated": "2026-12-07T20:40:16Z"
 },
 {
 "date": "2026-11-28",
