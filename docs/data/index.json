@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T23:49:12Z",
+"updated": "2026-12-12T00:41:57Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,63 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-10",
+"count": 24128,
+"kinds": {
+"preprint": 7999,
+"paper": 14507,
+"thesis": 650,
+"report": 972
+},
+"sources": {
+"PhilArchive": 11972,
+"Zenodo": 7938,
+"arXiv": 1428,
+"DataCite": 763,
+"Research Square": 592,
+"bioRxiv": 277,
+"HAL": 209,
+"Preprints.org": 185,
+"Institute of Marine Engineering, Science and Technology (IMa": 106,
+"The Conversation Media Group Ltd": 89,
+"ChemRxiv": 72,
+"PsyArXiv": 68,
+"Copernicus GmbH": 55,
+"medRxiv": 53,
+"Authorea": 46,
+"SocArXiv": 40,
+"Center for Open Science": 14,
+"Mongabay": 14,
+"IACR ePrint": 13,
+"EcoEvoRxiv": 13,
+"MetaArXiv": 11,
+"American Association for Cancer Research (AACR)": 11,
+"EarthArXiv": 9,
+"engrXiv": 9,
+"Front Matter": 8,
+"Cambridge Open Engage": 8,
+"Geological Society of America": 7,
+"JMIR Publications Inc.": 7,
+"FapUNIFESP (SciELO)": 6,
+"PhilSci-Archive": 5,
+"Microbiology Society": 5,
+"Florida International University": 5,
+"CESifo": 5,
+"INPLASY - International Platform of Registered Systematic Re": 5,
+"Office of Scientific and Technical Information (OSTI)": 5,
+"Cassyni": 4,
+"International Centre for Integrated Mountain Development (IC": 4,
+"openRxiv": 3,
+"Paideia Studio (publications)": 3,
+"NPG Publishing": 3
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-12T00:05:46Z"
+},
 {
 "date": "2026-12-09",
 "count": 18705,
@@ -175,44 +232,45 @@
 },
 {
 "date": "2026-12-07",
-"count": 13716,
+"count": 9998,
 "kinds": {
-"preprint": 5311,
-"paper": 7217,
-"thesis": 374,
-"report": 814
+"preprint": 5578,
+"paper": 3226,
+"thesis": 387,
+"report": 807
 },
 "sources": {
-"Zenodo": 6057,
-"PhilArchive": 4315,
-"arXiv": 1524,
-"DataCite": 423,
+"Zenodo": 5934,
+"arXiv": 1915,
+"DataCite": 443,
 "Research Square": 355,
-"HAL": 213,
+"PhilArchive": 248,
+"HAL": 241,
 "bioRxiv": 191,
 "Preprints.org": 152,
 "ChemRxiv": 71,
 "The Conversation Media Group Ltd": 67,
 "medRxiv": 34,
 "Florida International University": 30,
+"IACR ePrint": 28,
 "PsyArXiv": 28,
 "Copernicus GmbH": 23,
 "Authorea": 19,
 "engrXiv": 17,
-"IACR ePrint": 16,
 "Cambridge Open Engage": 14,
 "American Association for Cancer Research (AACR)": 12,
 "Universidad Estatal Amazónica": 12,
-"CESifo": 11,
+"CESifo": 12,
+"NPG Publishing": 11,
 "Front Matter": 9,
+"F1000 Research Ltd": 8,
+"JMIR Publications Inc.": 8,
 "Banco de la República": 8,
 "Mongabay": 7,
 "EarthArXiv": 7,
 "Springer Science and Business Media LLC": 6,
-"F1000 Research Ltd": 6,
 "PhilSci-Archive": 5,
 "Society for Artistic Research": 5,
-"JMIR Publications Inc.": 5,
 "INPLASY - International Platform of Registered Systematic Re": 5,
 "eLife Sciences Publications, Ltd": 4,
 "University of Ottawa Library": 4,
@@ -221,14 +279,13 @@
 "SocArXiv": 3,
 "XSci Ltd.": 3,
 "Optica Publishing Group": 3,
-"EdArXiv": 2,
-"Jiangxi Province ChengZhu Environmental Engineering Company ": 2
+"Office of Scientific and Technical Information (OSTI)": 3
 },
 "errors": [
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-08T19:06:19Z"
+"generated": "2026-12-12T00:22:30Z"
 },
 {
 "date": "2026-12-06",
@@ -391,19 +448,19 @@
 },
 {
 "date": "2026-12-03",
-"count": 13085,
+"count": 13164,
 "kinds": {
-"preprint": 7242,
-"paper": 4804,
-"thesis": 312,
-"report": 727
+"preprint": 7208,
+"paper": 4870,
+"thesis": 327,
+"report": 759
 },
 "sources": {
-"Zenodo": 9194,
-"arXiv": 1853,
-"DataCite": 446,
+"Zenodo": 9192,
+"arXiv": 1885,
+"DataCite": 465,
 "Research Square": 396,
-"HAL": 230,
+"HAL": 244,
 "bioRxiv": 201,
 "Preprints.org": 157,
 "The Conversation Media Group Ltd": 91,
@@ -412,22 +469,22 @@
 "Authorea": 45,
 "Copernicus GmbH": 33,
 "OSF Preprints": 32,
+"IACR ePrint": 29,
 "American Association for Cancer Research (AACR)": 23,
-"PhilArchive": 19,
+"Office of Scientific and Technical Information (OSTI)": 16,
 "Cambridge Open Engage": 15,
-"IACR ePrint": 14,
 "SocArXiv": 14,
-"Office of Scientific and Technical Information (OSTI)": 12,
 "PsyArXiv": 11,
 "Mongabay": 11,
 "EarthArXiv": 11,
 "eLife Sciences Publications, Ltd": 9,
+"Springer Science and Business Media LLC": 9,
 "Front Matter": 9,
 "Florida International University": 9,
+"JMIR Publications Inc.": 9,
+"NPG Publishing": 9,
 "Optica Publishing Group": 8,
-"Springer Science and Business Media LLC": 8,
 "EcoEvoRxiv": 8,
-"JMIR Publications Inc.": 8,
 "Universidad Estatal Amazónica": 7,
 "CESifo": 6,
 "Qeios Ltd": 5,
@@ -437,14 +494,14 @@
 "PhilSci-Archive": 3,
 "FapUNIFESP (SciELO)": 3,
 "AARP Research": 3,
-"Karolinska Institutet": 2,
-"European Corporate Governance Institute (ECGI)": 2
+"British Academy": 3,
+"Karolinska Institutet": 2
 },
 "errors": [
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-07T20:29:55Z"
+"generated": "2026-12-12T00:41:56Z"
 },
 {
 "date": "2026-12-02",
