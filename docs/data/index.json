@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15T03:15:26Z",
+"updated": "2026-12-17T14:35:24Z",
 "sources": [
 {
 "key": "arxiv",
@@ -60,6 +60,65 @@
 ],
 "days": [
 {
+"date": "2026-12-16",
+"count": 14061,
+"kinds": {
+"preprint": 3077,
+"paper": 10405,
+"report": 247,
+"thesis": 332
+},
+"sources": {
+"PhilArchive": 10405,
+"arXiv": 1548,
+"DataCite": 667,
+"Research Square": 392,
+"bioRxiv": 273,
+"The Conversation Media Group Ltd": 86,
+"ChemRxiv": 78,
+"Copernicus GmbH": 74,
+"Preprints.org": 73,
+"medRxiv": 72,
+"Authorea": 54,
+"PsyArXiv": 45,
+"American Association for Cancer Research (AACR)": 37,
+"SocArXiv": 24,
+"EarthArXiv": 22,
+"Universidad Estatal Amazónica": 16,
+"IACR ePrint": 15,
+"OSF Preprints": 13,
+"Mongabay": 13,
+"Front Matter": 12,
+"EcoEvoRxiv": 11,
+"INPLASY - International Platform of Registered Systematic Re": 11,
+"engrXiv": 9,
+"EdArXiv": 9,
+"Optica Publishing Group": 8,
+"AARP Research": 8,
+"Cambridge Open Engage": 6,
+"JMIR Publications Inc.": 6,
+"PhilSci-Archive": 5,
+"Ættila Journals": 5,
+"FapUNIFESP (SciELO)": 5,
+"MetaArXiv": 5,
+"Geological Society of America": 5,
+"eLife Sciences Publications, Ltd": 3,
+"Springer Science and Business Media LLC": 3,
+"Editora da Universidade de Vassouras": 3,
+"Karolinska Institutet": 2,
+"University of Ottawa Library": 2,
+"American Diabetes Association": 2,
+"Colorado College, Tutt Library": 2
+},
+"errors": [
+"hal",
+"zenodo",
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-17T13:56:04Z"
+},
+{
 "date": "2026-12-14",
 "count": 155095,
 "kinds": {
@@ -115,6 +174,57 @@
 "openalex_reports"
 ],
 "generated": "2026-12-15T02:46:20Z"
+},
+{
+"date": "2026-12-13",
+"count": 1573,
+"kinds": {
+"preprint": 1369,
+"paper": 160,
+"report": 19,
+"thesis": 25
+},
+"sources": {
+"arXiv": 963,
+"PhilArchive": 160,
+"DataCite": 124,
+"ChemRxiv": 56,
+"bioRxiv": 50,
+"medRxiv": 50,
+"The Conversation Media Group Ltd": 25,
+"NPG Publishing": 23,
+"Cambridge Open Engage": 23,
+"IACR ePrint": 20,
+"PsyArXiv": 17,
+"engrXiv": 14,
+"EarthArXiv": 10,
+"Polygence": 9,
+"JMIR Publications Inc.": 5,
+"INPLASY - International Platform of Registered Systematic Re": 3,
+"Front Matter": 2,
+"CABI Publishing": 2,
+"XSci Ltd.": 2,
+"European Corporate Governance Institute (ECGI)": 2,
+"Openscholar": 2,
+"SocArXiv": 1,
+"GARCH Quant LLC": 1,
+"Research Square": 1,
+"Authorea": 1,
+"Springer Science and Business Media LLC": 1,
+"East Asia Forum": 1,
+"Userhub": 1,
+"TISHK-Center for Kurdistan Studies": 1,
+"ICAILY International Foundation for Advanced Research, Artif": 1,
+"King Abdullah Petroleum Studies and Research Center": 1,
+"FAO": 1
+},
+"errors": [
+"hal",
+"zenodo",
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-17T14:10:59Z"
 },
 {
 "date": "2026-12-12",
@@ -276,42 +386,42 @@
 },
 {
 "date": "2026-12-09",
-"count": 11137,
+"count": 10351,
 "kinds": {
-"preprint": 5720,
-"paper": 3185,
-"thesis": 410,
-"report": 1822
+"preprint": 5557,
+"paper": 2714,
+"report": 1792,
+"thesis": 288
 },
 "sources": {
-"Zenodo": 5757,
-"arXiv": 1683,
-"DataCite": 1486,
-"PhilArchive": 509,
+"Zenodo": 5617,
+"arXiv": 1711,
+"DataCite": 1488,
 "Research Square": 382,
-"HAL": 281,
 "bioRxiv": 267,
 "Preprints.org": 165,
 "The Conversation Media Group Ltd": 98,
 "ChemRxiv": 85,
+"PhilArchive": 68,
 "medRxiv": 53,
 "Authorea": 40,
 "SocArXiv": 36,
 "Copernicus GmbH": 35,
+"IACR ePrint": 33,
 "PsyArXiv": 31,
 "American Association for Cancer Research (AACR)": 26,
 "Cambridge Open Engage": 18,
+"Office of Scientific and Technical Information (OSTI)": 16,
 "EarthArXiv": 14,
-"Office of Scientific and Technical Information (OSTI)": 13,
+"JMIR Publications Inc.": 13,
+"NPG Publishing": 10,
 "Mongabay": 10,
-"JMIR Publications Inc.": 10,
+"Springer Science and Business Media LLC": 9,
 "Front Matter": 8,
-"Springer Science and Business Media LLC": 8,
 "Cassyni": 8,
 "Microbiology Society": 7,
 "INPLASY - International Platform of Registered Systematic Re": 6,
 "American Diabetes Association": 5,
-"NPG Publishing": 5,
 "AARP Research": 5,
 "Optica Publishing Group": 4,
 "OSF Preprints": 4,
@@ -326,11 +436,11 @@
 "Jiangxi Province ChengZhu Environmental Engineering Company ": 2
 },
 "errors": [
-"iacr",
+"hal",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-13T22:26:47Z"
+"generated": "2026-12-17T14:35:23Z"
 },
 {
 "date": "2026-12-08",
