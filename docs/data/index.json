@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T13:14:49Z",
+"updated": "2026-12-20T13:21:52Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,49 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-19",
+"count": 29005,
+"kinds": {
+"preprint": 2676,
+"paper": 25301,
+"thesis": 57,
+"report": 971
+},
+"sources": {
+"PhilArchive": 23101,
+"Zenodo": 5555,
+"DataCite": 119,
+"bioRxiv": 98,
+"PsyArXiv": 26,
+"HAL": 25,
+"SocArXiv": 15,
+"EarthArXiv": 11,
+"IACR ePrint": 8,
+"The Conversation Media Group Ltd": 6,
+"Research Square": 6,
+"World Association for Sustainable Development (WASD)": 6,
+"Recognition Physics Research Institute": 5,
+"Cambridge Open Engage": 5,
+"PhilSci-Archive": 3,
+"INPLASY - International Platform of Registered Systematic Re": 3,
+"Authorea": 2,
+"Front Matter": 2,
+"East Asia Forum": 2,
+"OSF Preprints": 1,
+"ScholarRx": 1,
+"Society for Artistic Research": 1,
+"University of Ottawa Library": 1,
+"JMIR Publications Inc.": 1,
+"Civic Science Media Lab": 1,
+"Symfield Research": 1
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-20T12:55:30Z"
+},
 {
 "date": "2026-12-18",
 "count": 22697,
@@ -176,34 +219,37 @@
 },
 {
 "date": "2026-12-16",
-"count": 14061,
+"count": 10609,
 "kinds": {
-"preprint": 3077,
-"paper": 10405,
-"report": 247,
-"thesis": 332
+"preprint": 6127,
+"paper": 2992,
+"thesis": 461,
+"report": 1029
 },
 "sources": {
-"PhilArchive": 10405,
-"arXiv": 1548,
-"DataCite": 667,
+"Zenodo": 6002,
+"arXiv": 1934,
+"DataCite": 653,
 "Research Square": 392,
 "bioRxiv": 273,
-"The Conversation Media Group Ltd": 86,
+"HAL": 237,
+"PhilArchive": 221,
+"Preprints.org": 179,
+"The Conversation Media Group Ltd": 85,
 "ChemRxiv": 78,
 "Copernicus GmbH": 74,
-"Preprints.org": 73,
 "medRxiv": 72,
-"Authorea": 54,
-"PsyArXiv": 45,
+"Authorea": 53,
+"PsyArXiv": 46,
 "American Association for Cancer Research (AACR)": 37,
 "SocArXiv": 24,
 "EarthArXiv": 22,
 "Universidad Estatal Amazónica": 16,
-"IACR ePrint": 15,
 "OSF Preprints": 13,
 "Mongabay": 13,
-"Front Matter": 12,
+"Front Matter": 13,
+"IACR ePrint": 12,
+"JMIR Publications Inc.": 12,
 "EcoEvoRxiv": 11,
 "INPLASY - International Platform of Registered Systematic Re": 11,
 "engrXiv": 9,
@@ -211,27 +257,22 @@
 "Optica Publishing Group": 8,
 "AARP Research": 8,
 "Cambridge Open Engage": 6,
-"JMIR Publications Inc.": 6,
 "PhilSci-Archive": 5,
 "Ættila Journals": 5,
 "FapUNIFESP (SciELO)": 5,
 "MetaArXiv": 5,
 "Geological Society of America": 5,
+"Office of Scientific and Technical Information (OSTI)": 5,
+"Springer Science and Business Media LLC": 4,
 "eLife Sciences Publications, Ltd": 3,
-"Springer Science and Business Media LLC": 3,
 "Editora da Universidade de Vassouras": 3,
-"Karolinska Institutet": 2,
-"University of Ottawa Library": 2,
-"American Diabetes Association": 2,
-"Colorado College, Tutt Library": 2
+"Karolinska Institutet": 2
 },
 "errors": [
-"hal",
-"zenodo",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-17T13:56:04Z"
+"generated": "2026-12-20T13:09:49Z"
 },
 {
 "date": "2026-12-15",
@@ -401,27 +442,30 @@
 },
 {
 "date": "2026-12-12",
-"count": 28672,
+"count": 6405,
 "kinds": {
-"preprint": 3921,
-"paper": 23942,
-"thesis": 87,
-"report": 722
+"preprint": 3466,
+"paper": 2160,
+"thesis": 88,
+"report": 691
 },
 "sources": {
-"PhilArchive": 21948,
-"Zenodo": 6290,
-"DataCite": 156,
+"Zenodo": 5054,
+"arXiv": 827,
+"DataCite": 161,
 "bioRxiv": 147,
-"HAL": 27,
-"engrXiv": 24,
+"HAL": 44,
+"PhilArchive": 36,
+"IACR ePrint": 24,
+"engrXiv": 23,
 "EarthArXiv": 11,
 "PsyArXiv": 8,
 "Research Square": 8,
+"INPLASY - International Platform of Registered Systematic Re": 8,
 "SocArXiv": 7,
 "Front Matter": 7,
 "The Conversation Media Group Ltd": 6,
-"INPLASY - International Platform of Registered Systematic Re": 5,
+"JMIR Publications Inc.": 6,
 "Office of Scientific and Technical Information (OSTI)": 4,
 "Optica Publishing Group": 3,
 "XSci Ltd.": 3,
@@ -433,15 +477,14 @@
 "Mongabay": 1,
 "National Institute for Health and Care Research": 1,
 "Qeios Ltd": 1,
-"JMIR Publications Inc.": 1,
+"NPG Publishing": 1,
 "European Center for Populism Studies (ECPS)": 1
 },
 "errors": [
-"iacr",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-13T22:13:59Z"
+"generated": "2026-12-20T13:21:50Z"
 },
 {
 "date": "2026-12-11",
