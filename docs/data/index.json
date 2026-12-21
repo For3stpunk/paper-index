@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T13:21:52Z",
+"updated": "2026-12-21T17:10:31Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,54 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-20",
+"count": 33666,
+"kinds": {
+"preprint": 3506,
+"paper": 29503,
+"thesis": 12,
+"report": 645
+},
+"sources": {
+"PhilArchive": 27515,
+"Zenodo": 5696,
+"Research Square": 179,
+"bioRxiv": 56,
+"ChemRxiv": 55,
+"HAL": 26,
+"PsyArXiv": 19,
+"Springer Science and Business Media LLC": 16,
+"The Conversation Media Group Ltd": 15,
+"DataCite": 15,
+"IACR ePrint": 11,
+"NPG Publishing": 9,
+"EcoEvoRxiv": 9,
+"F1000 Research Ltd": 6,
+"Cambridge Open Engage": 5,
+"JMIR Publications Inc.": 5,
+"SocArXiv": 4,
+"EarthArXiv": 4,
+"INPLASY - International Platform of Registered Systematic Re": 4,
+"Polygence": 3,
+"Front Matter": 2,
+"Authorea": 2,
+"FAO": 2,
+"GARCH Quant LLC": 1,
+"CABI Publishing": 1,
+"XSci Ltd.": 1,
+"Real Safety AI Foundation": 1,
+"East Asia Forum": 1,
+"American Finance Association": 1,
+"Office Khibrat Tibah for Research and Studies (Publications)": 1,
+"ADHOCON GmbH": 1
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-21T16:22:10Z"
+},
 {
 "date": "2026-12-19",
 "count": 29005,
@@ -161,22 +209,22 @@
 },
 {
 "date": "2026-12-17",
-"count": 37963,
+"count": 13133,
 "kinds": {
-"preprint": 6899,
-"paper": 28238,
-"thesis": 1219,
-"report": 1607
+"preprint": 7118,
+"paper": 3084,
+"thesis": 1238,
+"report": 1693
 },
 "sources": {
-"PhilArchive": 25934,
-"Zenodo": 6375,
-"DataCite": 2294,
-"arXiv": 1695,
+"Zenodo": 6430,
+"DataCite": 2256,
+"arXiv": 2011,
+"PhilArchive": 706,
 "Research Square": 421,
 "bioRxiv": 231,
-"HAL": 202,
-"Preprints.org": 188,
+"HAL": 215,
+"Preprints.org": 197,
 "Authorea": 102,
 "The Conversation Media Group Ltd": 79,
 "ChemRxiv": 65,
@@ -186,17 +234,20 @@
 "American Association for Cancer Research (AACR)": 33,
 "Copernicus GmbH": 24,
 "EarthArXiv": 18,
+"IACR ePrint": 12,
+"JMIR Publications Inc.": 12,
+"CESifo": 11,
 "Mongabay": 10,
 "OSF Preprints": 9,
 "eLife Sciences Publications, Ltd": 9,
 "Front Matter": 9,
+"Office of Scientific and Technical Information (OSTI)": 9,
 "Springer Science and Business Media LLC": 8,
 "EcoEvoRxiv": 8,
-"JMIR Publications Inc.": 8,
-"Office of Scientific and Technical Information (OSTI)": 8,
+"Universidad Estatal Amazónica": 7,
 "Organisation for Economic Co-Operation and Development (OECD": 7,
-"CESifo": 6,
-"F1000 Research Ltd": 5,
+"NPG Publishing": 6,
+"F1000 Research Ltd": 6,
 "Ættila Journals": 5,
 "INPLASY - International Platform of Registered Systematic Re": 5,
 "PhilSci-Archive": 4,
@@ -204,18 +255,14 @@
 "Even3": 4,
 "engrXiv": 4,
 "Geological Society of America": 4,
-"Karolinska Institutet": 3,
-"Shenzhen Medical Academy of Research and Translation": 2,
-"Morressier GmbH": 2,
-"Optica Publishing Group": 2,
-"Crossref": 2
+"XSci Ltd.": 3,
+"Karolinska Institutet": 3
 },
 "errors": [
-"iacr",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-18T13:24:55Z"
+"generated": "2026-12-21T16:55:05Z"
 },
 {
 "date": "2026-12-16",
@@ -391,20 +438,22 @@
 },
 {
 "date": "2026-12-13",
-"count": 1573,
+"count": 6529,
 "kinds": {
-"preprint": 1369,
-"paper": 160,
-"report": 19,
-"thesis": 25
+"preprint": 3598,
+"paper": 2180,
+"thesis": 51,
+"report": 700
 },
 "sources": {
-"arXiv": 963,
-"PhilArchive": 160,
-"DataCite": 124,
+"Zenodo": 5018,
+"arXiv": 967,
+"DataCite": 111,
+"HAL": 75,
 "ChemRxiv": 56,
 "bioRxiv": 50,
 "medRxiv": 50,
+"PhilArchive": 31,
 "The Conversation Media Group Ltd": 25,
 "NPG Publishing": 23,
 "Cambridge Open Engage": 23,
@@ -419,26 +468,25 @@
 "CABI Publishing": 2,
 "XSci Ltd.": 2,
 "European Corporate Governance Institute (ECGI)": 2,
-"Openscholar": 2,
+"King Abdullah Petroleum Studies and Research Center": 2,
 "SocArXiv": 1,
 "GARCH Quant LLC": 1,
 "Research Square": 1,
 "Authorea": 1,
 "Springer Science and Business Media LLC": 1,
+"F1000 Research Ltd": 1,
+"The Company of Biologists": 1,
 "East Asia Forum": 1,
 "Userhub": 1,
 "TISHK-Center for Kurdistan Studies": 1,
 "ICAILY International Foundation for Advanced Research, Artif": 1,
-"King Abdullah Petroleum Studies and Research Center": 1,
 "FAO": 1
 },
 "errors": [
-"hal",
-"zenodo",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-17T14:10:59Z"
+"generated": "2026-12-21T17:10:29Z"
 },
 {
 "date": "2026-12-12",
