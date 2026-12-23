@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T16:06:45Z",
+"updated": "2026-12-23T15:34:32Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,63 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-22",
+"count": 26208,
+"kinds": {
+"preprint": 6336,
+"paper": 17275,
+"thesis": 1617,
+"report": 980
+},
+"sources": {
+"PhilArchive": 14838,
+"Zenodo": 6305,
+"DataCite": 1740,
+"arXiv": 1650,
+"Research Square": 599,
+"HAL": 207,
+"Preprints.org": 140,
+"medRxiv": 133,
+"bioRxiv": 125,
+"The Conversation Media Group Ltd": 61,
+"PsyArXiv": 55,
+"IACR ePrint": 49,
+"SocArXiv": 39,
+"ChemRxiv": 32,
+"engrXiv": 24,
+"The Balagha Corpus": 21,
+"Copernicus GmbH": 21,
+"ScienceOpen": 20,
+"Jiangxi Province ChengZhu Environmental Engineering Company ": 15,
+"Front Matter": 12,
+"EcoEvoRxiv": 11,
+"Cambridge Open Engage": 10,
+"EarthArXiv": 9,
+"Authorea": 7,
+"eLife Sciences Publications, Ltd": 6,
+"Mongabay": 6,
+"PhilSci-Archive": 5,
+"Editora Alumniin": 5,
+"United Nations University Africa Natural Resources": 5,
+"EdArXiv": 4,
+"Springer Science and Business Media LLC": 4,
+"OSF Preprints": 3,
+"Optica Publishing Group": 3,
+"Recognition Physics Research Institute": 3,
+"Karolinska Institutet": 3,
+"American Association for Cancer Research (AACR)": 3,
+"CESifo": 3,
+"Shenzhen Medical Academy of Research and Translation": 2,
+"University of Ottawa Library": 2,
+"Even3": 2
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-23T14:41:46Z"
+},
 {
 "date": "2026-12-21",
 "count": 30628,
@@ -166,38 +223,42 @@
 },
 {
 "date": "2026-12-19",
-"count": 29005,
+"count": 7237,
 "kinds": {
-"preprint": 2676,
-"paper": 25301,
+"preprint": 3414,
+"paper": 2815,
 "thesis": 57,
-"report": 971
+"report": 951
 },
 "sources": {
-"PhilArchive": 23101,
-"Zenodo": 5555,
-"DataCite": 119,
+"Zenodo": 5413,
+"arXiv": 845,
+"PhilArchive": 592,
+"DataCite": 118,
 "bioRxiv": 98,
+"HAL": 33,
 "PsyArXiv": 26,
-"HAL": 25,
+"IACR ePrint": 21,
 "SocArXiv": 15,
 "EarthArXiv": 11,
-"IACR ePrint": 8,
+"JMIR Publications Inc.": 8,
+"World Association for Sustainable Development (WASD)": 7,
 "The Conversation Media Group Ltd": 6,
 "Research Square": 6,
-"World Association for Sustainable Development (WASD)": 6,
+"NPG Publishing": 5,
 "Recognition Physics Research Institute": 5,
 "Cambridge Open Engage": 5,
 "PhilSci-Archive": 3,
 "INPLASY - International Platform of Registered Systematic Re": 3,
+"CESifo": 3,
 "Authorea": 2,
 "Front Matter": 2,
+"Springer Science and Business Media LLC": 2,
 "East Asia Forum": 2,
 "OSF Preprints": 1,
 "ScholarRx": 1,
 "Society for Artistic Research": 1,
 "University of Ottawa Library": 1,
-"JMIR Publications Inc.": 1,
 "Civic Science Media Lab": 1,
 "Symfield Research": 1
 },
@@ -205,7 +266,7 @@
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-20T12:55:30Z"
+"generated": "2026-12-23T15:10:53Z"
 },
 {
 "date": "2026-12-18",
@@ -380,45 +441,46 @@
 },
 {
 "date": "2026-12-15",
-"count": 11147,
+"count": 10925,
 "kinds": {
-"preprint": 6613,
-"paper": 3164,
-"thesis": 435,
-"report": 935
+"preprint": 6489,
+"paper": 3050,
+"thesis": 459,
+"report": 927
 },
 "sources": {
-"Zenodo": 6085,
-"arXiv": 2024,
-"DataCite": 578,
+"Zenodo": 5933,
+"arXiv": 2045,
+"DataCite": 599,
 "Research Square": 569,
-"HAL": 293,
+"HAL": 298,
 "American Association for Cancer Research (AACR)": 276,
 "bioRxiv": 268,
-"PhilArchive": 233,
 "Preprints.org": 140,
 "medRxiv": 115,
 "The Conversation Media Group Ltd": 93,
+"PhilArchive": 72,
 "PsyArXiv": 67,
 "ChemRxiv": 65,
+"IACR ePrint": 40,
 "Cambridge Open Engage": 35,
 "SocArXiv": 28,
 "Copernicus GmbH": 26,
 "EdArXiv": 23,
 "Editora da Universidade de Vassouras": 19,
-"IACR ePrint": 15,
-"Front Matter": 14,
+"Front Matter": 15,
+"NPG Publishing": 14,
 "EarthArXiv": 10,
+"JMIR Publications Inc.": 10,
 "Office of Scientific and Technical Information (OSTI)": 9,
 "engrXiv": 8,
 "Mongabay": 8,
-"JMIR Publications Inc.": 8,
 "eLife Sciences Publications, Ltd": 6,
 "EcoEvoRxiv": 6,
 "INPLASY - International Platform of Registered Systematic Re": 6,
-"Optica Publishing Group": 5,
 "FapUNIFESP (SciELO)": 5,
 "Editora Alumniin": 5,
+"Optica Publishing Group": 5,
 "Authorea": 5,
 "CESifo": 5,
 "F1000 Research Ltd": 4,
@@ -426,14 +488,13 @@
 "agentschap Onroerend Erfgoed": 4,
 "Patient-Centered Outcomes Research Institute® (PCORI)": 4,
 "Geological Society of America": 3,
-"Karolinska Institutet": 3,
-"Microbiology Society": 3
+"Karolinska Institutet": 3
 },
 "errors": [
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-19T13:02:20Z"
+"generated": "2026-12-23T15:34:30Z"
 },
 {
 "date": "2026-12-14",
