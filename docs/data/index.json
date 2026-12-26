@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T14:59:17Z",
+"updated": "2026-12-26T14:47:16Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,54 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-25",
+"count": 25115,
+"kinds": {
+"preprint": 3666,
+"paper": 20204,
+"thesis": 552,
+"report": 693
+},
+"sources": {
+"PhilArchive": 18332,
+"Zenodo": 5646,
+"DataCite": 645,
+"Research Square": 309,
+"medRxiv": 37,
+"bioRxiv": 27,
+"SocArXiv": 21,
+"China Humanities Publishing House": 17,
+"IACR ePrint": 14,
+"HAL": 11,
+"EarthArXiv": 9,
+"EcoEvoRxiv": 7,
+"PsyArXiv": 6,
+"Mongabay": 4,
+"INPLASY - International Platform of Registered Systematic Re": 4,
+"The Conversation Media Group Ltd": 3,
+"Polygence": 3,
+"Cambridge Open Engage": 3,
+"Front Matter": 2,
+"Knowledge Futures": 2,
+"East Asia Forum": 2,
+"International Permafrost Association": 2,
+"Cifra Ltd – Russian Agency for Digital Standardization (RADS": 1,
+"Ættila Journals": 1,
+"TMR Publishing Group": 1,
+"Springer Science and Business Media LLC": 1,
+"University of Ottawa Library": 1,
+"Authorea": 1,
+"JMIR Publications Inc.": 1,
+"EMJ LIFE HOLDINGS PTE. LTD.": 1,
+"Shwetaungthagathu Consultancy Company Limited": 1
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-26T13:43:47Z"
+},
 {
 "date": "2026-12-24",
 "count": 25910,
@@ -178,23 +226,23 @@
 },
 {
 "date": "2026-12-22",
-"count": 26208,
+"count": 11795,
 "kinds": {
-"preprint": 6336,
-"paper": 17275,
-"thesis": 1617,
-"report": 980
+"preprint": 6458,
+"paper": 3013,
+"thesis": 1353,
+"report": 971
 },
 "sources": {
-"PhilArchive": 14838,
-"Zenodo": 6305,
-"DataCite": 1740,
-"arXiv": 1650,
+"Zenodo": 6126,
+"arXiv": 1995,
+"DataCite": 1448,
 "Research Square": 599,
-"HAL": 207,
+"PhilArchive": 385,
+"bioRxiv": 277,
+"HAL": 209,
 "Preprints.org": 140,
 "medRxiv": 133,
-"bioRxiv": 125,
 "The Conversation Media Group Ltd": 61,
 "PsyArXiv": 55,
 "IACR ePrint": 49,
@@ -205,33 +253,33 @@
 "Copernicus GmbH": 21,
 "ScienceOpen": 20,
 "Jiangxi Province ChengZhu Environmental Engineering Company ": 15,
-"Front Matter": 12,
+"Front Matter": 13,
 "EcoEvoRxiv": 11,
 "Cambridge Open Engage": 10,
 "EarthArXiv": 9,
 "Authorea": 7,
+"Office of Scientific and Technical Information (OSTI)": 7,
 "eLife Sciences Publications, Ltd": 6,
 "Mongabay": 6,
 "PhilSci-Archive": 5,
 "Editora Alumniin": 5,
 "United Nations University Africa Natural Resources": 5,
+"OSF Preprints": 4,
 "EdArXiv": 4,
 "Springer Science and Business Media LLC": 4,
-"OSF Preprints": 3,
+"JMIR Publications Inc.": 4,
 "Optica Publishing Group": 3,
 "Recognition Physics Research Institute": 3,
 "Karolinska Institutet": 3,
 "American Association for Cancer Research (AACR)": 3,
 "CESifo": 3,
-"Shenzhen Medical Academy of Research and Translation": 2,
-"University of Ottawa Library": 2,
-"Even3": 2
+"Shenzhen Medical Academy of Research and Translation": 2
 },
 "errors": [
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-23T14:41:46Z"
+"generated": "2026-12-26T14:25:20Z"
 },
 {
 "date": "2026-12-21",
@@ -392,35 +440,36 @@
 },
 {
 "date": "2026-12-18",
-"count": 10600,
+"count": 10257,
 "kinds": {
-"preprint": 5665,
-"paper": 3235,
-"thesis": 775,
-"report": 925
+"preprint": 5576,
+"paper": 2983,
+"thesis": 776,
+"report": 922
 },
 "sources": {
-"Zenodo": 5657,
-"arXiv": 1821,
-"DataCite": 1028,
-"PhilArchive": 490,
-"Research Square": 309,
+"Zenodo": 5700,
+"arXiv": 1833,
+"DataCite": 1030,
+"Research Square": 310,
 "bioRxiv": 239,
-"HAL": 222,
-"Preprints.org": 177,
-"Authorea": 132,
+"HAL": 224,
+"Preprints.org": 181,
+"Authorea": 133,
 "medRxiv": 76,
+"PhilArchive": 72,
 "The Conversation Media Group Ltd": 56,
 "PsyArXiv": 50,
 "IACR ePrint": 42,
 "ChemRxiv": 35,
-"American Association for Cancer Research (AACR)": 29,
+"American Association for Cancer Research (AACR)": 28,
 "EarthArXiv": 22,
 "Copernicus GmbH": 22,
 "SocArXiv": 21,
-"FapUNIFESP (SciELO)": 15,
-"Front Matter": 12,
+"FapUNIFESP (SciELO)": 14,
+"Front Matter": 13,
 "EcoEvoRxiv": 12,
+"JMIR Publications Inc.": 11,
 "Organisation for Economic Co-Operation and Development (OECD": 10,
 "Optica Publishing Group": 9,
 "Mongabay": 9,
@@ -428,15 +477,14 @@
 "eLife Sciences Publications, Ltd": 7,
 "engrXiv": 7,
 "Cambridge Open Engage": 7,
-"JMIR Publications Inc.": 7,
+"CESifo": 6,
 "F1000 Research Ltd": 5,
 "Geological Society of America": 5,
 "NPG Publishing": 5,
+"Springer Science and Business Media LLC": 4,
 "GARCH Quant LLC": 3,
-"Springer Science and Business Media LLC": 3,
 "ScienceOpen": 3,
 "Universidad Estatal Amazónica": 3,
-"CESifo": 3,
 "INPLASY - International Platform of Registered Systematic Re": 3,
 "Australian Orthopaedic Association National Joint Replacemen": 2,
 "Banco de España": 2
@@ -445,7 +493,7 @@
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-22T15:41:55Z"
+"generated": "2026-12-26T14:47:15Z"
 },
 {
 "date": "2026-12-17",
