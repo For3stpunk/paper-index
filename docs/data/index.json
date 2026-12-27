@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T14:47:16Z",
+"updated": "2026-12-27T14:43:48Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,47 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-26",
+"count": 25317,
+"kinds": {
+"preprint": 3470,
+"paper": 20317,
+"thesis": 662,
+"report": 868
+},
+"sources": {
+"PhilArchive": 18544,
+"Zenodo": 5681,
+"DataCite": 815,
+"The Balagha Corpus": 81,
+"HAL": 55,
+"bioRxiv": 38,
+"Center for Open Science": 24,
+"IACR ePrint": 16,
+"EarthArXiv": 9,
+"EdArXiv": 8,
+"PsyArXiv": 8,
+"Optica Publishing Group": 8,
+"Cambridge Open Engage": 6,
+"The Conversation Media Group Ltd": 5,
+"Authorea": 3,
+"GARCH Quant LLC": 3,
+"SocArXiv": 2,
+"Ættila Journals": 2,
+"Polygence": 2,
+"East Asia Forum": 2,
+"INPLASY - International Platform of Registered Systematic Re": 2,
+"Shenzhen Medical Academy of Research and Translation": 1,
+"University of Ottawa Library": 1,
+"CarbonPlan": 1
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-27T14:04:10Z"
+},
 {
 "date": "2026-12-25",
 "count": 25115,
@@ -166,24 +207,26 @@
 },
 {
 "date": "2026-12-23",
-"count": 37946,
+"count": 9707,
 "kinds": {
-"paper": 30837,
-"preprint": 5107,
-"thesis": 381,
-"report": 1621
+"preprint": 4896,
+"paper": 3712,
+"thesis": 155,
+"report": 944
 },
 "sources": {
-"PhilArchive": 28544,
-"Zenodo": 7098,
-"DataCite": 1104,
+"Zenodo": 6749,
+"PhilArchive": 1362,
 "Research Square": 556,
 "Preprints.org": 164,
-"HAL": 83,
+"DataCite": 150,
+"bioRxiv": 122,
+"medRxiv": 84,
+"HAL": 84,
 "ChemRxiv": 71,
+"IACR ePrint": 64,
 "The Conversation Media Group Ltd": 57,
 "PsyArXiv": 44,
-"IACR ePrint": 26,
 "Copernicus GmbH": 23,
 "Authorea": 18,
 "EarthArXiv": 15,
@@ -195,8 +238,8 @@
 "EcoEvoRxiv": 8,
 "eLife Sciences Publications, Ltd": 7,
 "Springer Science and Business Media LLC": 7,
+"JMIR Publications Inc.": 7,
 "EdArXiv": 6,
-"JMIR Publications Inc.": 6,
 "Mongabay": 5,
 "Office of Scientific and Technical Information (OSTI)": 5,
 "Cambridge Open Engage": 4,
@@ -211,18 +254,14 @@
 "Optica Publishing Group": 2,
 "East Asia Forum": 2,
 "Rights and Resources Initiative": 2,
-"FapUNIFESP (SciELO)": 1,
-"GARCH Quant LLC": 1,
-"TMR Publishing Group": 1
+"FapUNIFESP (SciELO)": 1
 },
 "errors": [
 "arxiv",
-"biorxiv",
-"medrxiv",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-24T14:35:14Z"
+"generated": "2026-12-27T14:28:50Z"
 },
 {
 "date": "2026-12-22",
@@ -393,22 +432,22 @@
 },
 {
 "date": "2026-12-19",
-"count": 7237,
+"count": 6676,
 "kinds": {
-"preprint": 3414,
-"paper": 2815,
-"thesis": 57,
-"report": 951
+"preprint": 3351,
+"paper": 2351,
+"thesis": 42,
+"report": 932
 },
 "sources": {
-"Zenodo": 5413,
-"arXiv": 845,
-"PhilArchive": 592,
-"DataCite": 118,
+"Zenodo": 5388,
+"arXiv": 849,
+"PhilArchive": 116,
 "bioRxiv": 98,
+"DataCite": 53,
 "HAL": 33,
 "PsyArXiv": 26,
-"IACR ePrint": 21,
+"IACR ePrint": 20,
 "SocArXiv": 15,
 "EarthArXiv": 11,
 "JMIR Publications Inc.": 8,
@@ -419,16 +458,17 @@
 "Recognition Physics Research Institute": 5,
 "Cambridge Open Engage": 5,
 "PhilSci-Archive": 3,
+"Springer Science and Business Media LLC": 3,
 "INPLASY - International Platform of Registered Systematic Re": 3,
 "CESifo": 3,
 "Authorea": 2,
 "Front Matter": 2,
-"Springer Science and Business Media LLC": 2,
 "East Asia Forum": 2,
 "OSF Preprints": 1,
 "ScholarRx": 1,
 "Society for Artistic Research": 1,
 "University of Ottawa Library": 1,
+"The Company of Biologists": 1,
 "Civic Science Media Lab": 1,
 "Symfield Research": 1
 },
@@ -436,7 +476,7 @@
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-23T15:10:53Z"
+"generated": "2026-12-27T14:43:47Z"
 },
 {
 "date": "2026-12-18",
