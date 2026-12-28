@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T14:43:48Z",
+"updated": "2026-12-28T17:49:32Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,51 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-27",
+"count": 25644,
+"kinds": {
+"preprint": 3750,
+"paper": 20692,
+"thesis": 235,
+"report": 967
+},
+"sources": {
+"PhilArchive": 19073,
+"Zenodo": 6031,
+"DataCite": 302,
+"ChemRxiv": 34,
+"PsyArXiv": 27,
+"bioRxiv": 25,
+"medRxiv": 23,
+"HAL": 23,
+"The Conversation Media Group Ltd": 18,
+"EdArXiv": 15,
+"IACR ePrint": 12,
+"engrXiv": 12,
+"EarthArXiv": 7,
+"SocArXiv": 6,
+"Polygence": 6,
+"Ættila Journals": 5,
+"INPLASY - International Platform of Registered Systematic Re": 4,
+"University of Ottawa Library": 3,
+"XSci Ltd.": 3,
+"JMIR Publications Inc.": 3,
+"NPG Publishing": 2,
+"Society for Artistic Research": 2,
+"The Balagha Corpus": 2,
+"Authorea": 2,
+"Front Matter": 1,
+"OSF Preprints": 1,
+"East Asia Forum": 1,
+"King Abdullah Petroleum Studies and Research Center": 1
+},
+"errors": [
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-28T17:18:10Z"
+},
 {
 "date": "2026-12-26",
 "count": 25317,
@@ -150,60 +195,60 @@
 },
 {
 "date": "2026-12-24",
-"count": 25910,
+"count": 9880,
 "kinds": {
-"preprint": 5379,
-"paper": 19416,
-"report": 758,
-"thesis": 357
+"preprint": 5222,
+"paper": 3121,
+"report": 797,
+"thesis": 740
 },
 "sources": {
-"PhilArchive": 17386,
-"Zenodo": 5776,
+"Zenodo": 5312,
 "arXiv": 1310,
-"Research Square": 701,
-"DataCite": 389,
-"Preprints.org": 59,
+"PhilArchive": 1088,
+"DataCite": 872,
+"Research Square": 702,
+"Preprints.org": 197,
 "Copernicus GmbH": 48,
+"Psychopharmacology Institute": 45,
+"HAL": 43,
 "American Association for Cancer Research (AACR)": 34,
+"IACR ePrint": 31,
 "ChemRxiv": 30,
 "Recognition Physics Research Institute": 22,
 "The Conversation Media Group Ltd": 22,
 "PsyArXiv": 21,
-"IACR ePrint": 15,
 "EarthArXiv": 14,
-"HAL": 8,
+"NPG Publishing": 10,
+"Front Matter": 7,
 "Mongabay": 7,
 "Polygence": 7,
-"Front Matter": 6,
 "Cambridge Open Engage": 6,
+"bioRxiv": 4,
 "INPLASY - International Platform of Registered Systematic Re": 4,
-"bioRxiv": 3,
 "SocArXiv": 3,
+"Springer Science and Business Media LLC": 3,
 "American Diabetes Association": 3,
 "University of Ottawa Library": 3,
+"JMIR Publications Inc.": 3,
 "Office of Scientific and Technical Information (OSTI)": 3,
 "OSF Preprints": 2,
 "Geological Society of America": 2,
 "OAE Publishing Inc.": 2,
 "Optica Publishing Group": 2,
 "Authorea": 2,
-"Springer Science and Business Media LLC": 2,
-"JMIR Publications Inc.": 2,
 "XSci Ltd.": 2,
 "Organisation for Economic Co-Operation and Development (OECD": 2,
 "East Asia Forum": 2,
 "Shenzhen Medical Academy of Research and Translation": 1,
 "CarbonPlan": 1,
-"Ættila Journals": 1,
-"eLife Sciences Publications, Ltd": 1,
-"Society for Artistic Research": 1
+"Ættila Journals": 1
 },
 "errors": [
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-25T14:26:42Z"
+"generated": "2026-12-28T17:34:09Z"
 },
 {
 "date": "2026-12-23",
@@ -379,28 +424,28 @@
 },
 {
 "date": "2026-12-20",
-"count": 7422,
+"count": 7072,
 "kinds": {
-"preprint": 4229,
-"paper": 2530,
+"preprint": 4156,
+"paper": 2270,
 "thesis": 30,
-"report": 633
+"report": 616
 },
 "sources": {
-"Zenodo": 5306,
-"arXiv": 1078,
-"PhilArchive": 459,
+"Zenodo": 5297,
+"arXiv": 1079,
 "Research Square": 179,
+"PhilArchive": 119,
 "DataCite": 117,
-"openRxiv": 56,
+"bioRxiv": 56,
 "ChemRxiv": 55,
-"HAL": 26,
+"HAL": 25,
 "IACR ePrint": 20,
 "PsyArXiv": 19,
 "Springer Science and Business Media LLC": 16,
 "The Conversation Media Group Ltd": 15,
-"NPG Publishing": 9,
 "EcoEvoRxiv": 9,
+"NPG Publishing": 8,
 "JMIR Publications Inc.": 8,
 "CESifo": 7,
 "F1000 Research Ltd": 6,
@@ -423,12 +468,10 @@
 "ADHOCON GmbH": 1
 },
 "errors": [
-"biorxiv",
-"medrxiv",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-24T14:53:47Z"
+"generated": "2026-12-28T17:49:31Z"
 },
 {
 "date": "2026-12-19",
