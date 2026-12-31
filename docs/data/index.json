@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T15:27:27Z",
+"updated": "2026-12-31T15:54:00Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,64 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-30",
+"count": 18583,
+"kinds": {
+"preprint": 7097,
+"paper": 10089,
+"report": 1047,
+"thesis": 350
+},
+"sources": {
+"Zenodo": 7764,
+"PhilArchive": 7592,
+"arXiv": 1628,
+"DataCite": 385,
+"Research Square": 314,
+"bioRxiv": 307,
+"ChemRxiv": 142,
+"Preprints.org": 85,
+"medRxiv": 81,
+"IACR ePrint": 58,
+"The Conversation Media Group Ltd": 37,
+"SocArXiv": 26,
+"PsyArXiv": 24,
+"Authorea": 14,
+"American Association for Cancer Research (AACR)": 14,
+"EdArXiv": 12,
+"EarthArXiv": 11,
+"Mongabay": 10,
+"JMIR Publications Inc.": 8,
+"Recognition Physics Research Institute": 7,
+"eLife Sciences Publications, Ltd": 5,
+"American Diabetes Association": 5,
+"Paideia Studio (publications)": 5,
+"INPLASY - International Platform of Registered Systematic Re": 4,
+"OSF Preprints": 3,
+"GARCH Quant LLC": 3,
+"Optica Publishing Group": 3,
+"Cambridge Open Engage": 3,
+"Front Matter": 3,
+"FapUNIFESP (SciELO)": 3,
+"AARP Research": 3,
+"University of Ottawa Library": 2,
+"XSci Ltd.": 2,
+"Karolinska Institutet": 2,
+"Springer Science and Business Media LLC": 2,
+"East Asia Forum": 2,
+"Office of Scientific and Technical Information (OSTI)": 2,
+"FAO": 2,
+"Morressier GmbH": 1,
+"TMR Publishing Group": 1
+},
+"errors": [
+"hal",
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2026-12-31T15:10:58Z"
+},
 {
 "date": "2026-12-29",
 "count": 36048,
@@ -176,48 +234,50 @@
 },
 {
 "date": "2026-12-27",
-"count": 25644,
+"count": 7647,
 "kinds": {
-"preprint": 3750,
-"paper": 20692,
-"thesis": 235,
-"report": 967
+"preprint": 4376,
+"paper": 2119,
+"report": 920,
+"thesis": 232
 },
 "sources": {
-"PhilArchive": 19073,
-"Zenodo": 6031,
-"DataCite": 302,
+"Zenodo": 5719,
+"arXiv": 849,
+"PhilArchive": 546,
+"DataCite": 310,
 "ChemRxiv": 34,
 "PsyArXiv": 27,
 "bioRxiv": 25,
 "medRxiv": 23,
-"HAL": 23,
+"IACR ePrint": 18,
 "The Conversation Media Group Ltd": 18,
 "EdArXiv": 15,
-"IACR ePrint": 12,
 "engrXiv": 12,
 "EarthArXiv": 7,
 "SocArXiv": 6,
 "Polygence": 6,
 "Ættila Journals": 5,
+"JMIR Publications Inc.": 4,
 "INPLASY - International Platform of Registered Systematic Re": 4,
 "University of Ottawa Library": 3,
 "XSci Ltd.": 3,
-"JMIR Publications Inc.": 3,
 "NPG Publishing": 2,
 "Society for Artistic Research": 2,
 "The Balagha Corpus": 2,
 "Authorea": 2,
 "Front Matter": 1,
 "OSF Preprints": 1,
+"Springer Science and Business Media LLC": 1,
 "East Asia Forum": 1,
 "King Abdullah Petroleum Studies and Research Center": 1
 },
 "errors": [
+"hal",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-28T17:18:10Z"
+"generated": "2026-12-31T15:31:16Z"
 },
 {
 "date": "2026-12-26",
@@ -377,38 +437,41 @@
 },
 {
 "date": "2026-12-23",
-"count": 9707,
+"count": 10475,
 "kinds": {
-"preprint": 4896,
-"paper": 3712,
-"thesis": 155,
-"report": 944
+"preprint": 6813,
+"paper": 2413,
+"report": 929,
+"thesis": 320
 },
 "sources": {
-"Zenodo": 6749,
-"PhilArchive": 1362,
+"Zenodo": 6697,
+"arXiv": 1973,
 "Research Square": 556,
+"DataCite": 351,
 "Preprints.org": 164,
-"DataCite": 150,
 "bioRxiv": 122,
 "medRxiv": 84,
-"HAL": 84,
 "ChemRxiv": 71,
-"IACR ePrint": 64,
+"IACR ePrint": 59,
 "The Conversation Media Group Ltd": 57,
+"PhilArchive": 51,
 "PsyArXiv": 44,
 "Copernicus GmbH": 23,
+"openRxiv": 21,
 "Authorea": 18,
 "EarthArXiv": 15,
+"JMIR Publications Inc.": 13,
 "Front Matter": 13,
 "Jiangxi Province ChengZhu Environmental Engineering Company ": 12,
 "American Association for Cancer Research (AACR)": 11,
 "engrXiv": 9,
+"Psychopharmacology Institute": 9,
 "Recognition Physics Research Institute": 8,
 "EcoEvoRxiv": 8,
+"NPG Publishing": 8,
 "eLife Sciences Publications, Ltd": 7,
 "Springer Science and Business Media LLC": 7,
-"JMIR Publications Inc.": 7,
 "EdArXiv": 6,
 "Mongabay": 5,
 "Office of Scientific and Technical Information (OSTI)": 5,
@@ -421,17 +484,14 @@
 "CESifo": 3,
 "Cemmap": 3,
 "Karolinska Institutet": 2,
-"Optica Publishing Group": 2,
-"East Asia Forum": 2,
-"Rights and Resources Initiative": 2,
-"FapUNIFESP (SciELO)": 1
+"Optica Publishing Group": 2
 },
 "errors": [
-"arxiv",
+"hal",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-27T14:28:50Z"
+"generated": "2026-12-31T15:53:59Z"
 },
 {
 "date": "2026-12-22",
