@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T15:54:00Z",
+"updated": "2027-01-01T16:21:52Z",
 "sources": [
 {
 "key": "arxiv",
@@ -59,6 +59,64 @@
 }
 ],
 "days": [
+{
+"date": "2026-12-31",
+"count": 12358,
+"kinds": {
+"preprint": 6972,
+"paper": 4440,
+"report": 945,
+"thesis": 1
+},
+"sources": {
+"Zenodo": 8170,
+"PhilArchive": 1853,
+"arXiv": 1649,
+"bioRxiv": 192,
+"Research Square": 190,
+"ChemRxiv": 40,
+"medRxiv": 35,
+"IACR ePrint": 26,
+"DataCite": 21,
+"PsyArXiv": 19,
+"EarthArXiv": 16,
+"EdArXiv": 14,
+"SocArXiv": 14,
+"PhilSci-Archive": 13,
+"The Conversation Media Group Ltd": 13,
+"American Association for Cancer Research (AACR)": 10,
+"Mongabay": 8,
+"Society for Artistic Research": 8,
+"Authorea": 7,
+"eLife Sciences Publications, Ltd": 6,
+"7 Hills Neo Press": 6,
+"GARCH Quant LLC": 5,
+"Cambridge Open Engage": 5,
+"Optica Publishing Group": 3,
+"XSci Ltd.": 3,
+"Front Matter": 3,
+"EcoEvoRxiv": 3,
+"JMIR Publications Inc.": 3,
+"OSF Preprints": 2,
+"Springer Science and Business Media LLC": 2,
+"Shenzhen Medical Academy of Research and Translation": 2,
+"Ættila Journals": 2,
+"Qeios Ltd": 2,
+"East Asia Forum": 2,
+"مكتب خبرات طيبة للبحوث والدراسات": 2,
+"Cifra Ltd - Russian Agency for Digital Standardization (RADS": 1,
+"Recognition Physics Research Institute": 1,
+"OAE Publishing Inc.": 1,
+"Morressier GmbH": 1,
+"University of Ottawa Library": 1
+},
+"errors": [
+"hal",
+"openalex_theses",
+"openalex_reports"
+],
+"generated": "2027-01-01T15:38:42Z"
+},
 {
 "date": "2026-12-30",
 "count": 18583,
@@ -177,37 +235,36 @@
 },
 {
 "date": "2026-12-28",
-"count": 20069,
+"count": 9744,
 "kinds": {
-"preprint": 6268,
-"paper": 12843,
-"thesis": 86,
-"report": 872
+"preprint": 6310,
+"paper": 2433,
+"report": 847,
+"thesis": 154
 },
 "sources": {
-"PhilArchive": 10883,
-"Zenodo": 6473,
-"arXiv": 1329,
+"Zenodo": 6254,
+"arXiv": 1643,
+"PhilArchive": 394,
 "Research Square": 289,
 "bioRxiv": 267,
 "Preprints.org": 220,
+"DataCite": 162,
 "Authorea": 113,
 "ChemRxiv": 94,
-"DataCite": 87,
 "The Conversation Media Group Ltd": 61,
 "medRxiv": 55,
 "PsyArXiv": 38,
-"HAL": 17,
 "SocArXiv": 15,
 "Cifra Ltd – Russian Agency for Digital Standardization (RADS": 15,
 "Cambridge Open Engage": 13,
 "American Association for Cancer Research (AACR)": 12,
+"JMIR Publications Inc.": 11,
 "FapUNIFESP (SciELO)": 9,
+"Springer Science and Business Media LLC": 9,
 "NPG Publishing": 8,
 "EarthArXiv": 7,
-"Springer Science and Business Media LLC": 6,
 "Mongabay": 5,
-"JMIR Publications Inc.": 5,
 "Recognition Physics Research Institute": 4,
 "INPLASY - International Platform of Registered Systematic Re": 4,
 "FAO": 4,
@@ -224,13 +281,15 @@
 "Real Safety AI Foundation": 2,
 "Banco de la Republica Colombia": 1,
 "Universidad San Francisco De Quito": 1,
-"OAE Publishing Inc.": 1
+"OAE Publishing Inc.": 1,
+"XSci Ltd.": 1
 },
 "errors": [
+"hal",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-29T16:06:20Z"
+"generated": "2027-01-01T16:01:55Z"
 },
 {
 "date": "2026-12-27",
@@ -380,31 +439,31 @@
 },
 {
 "date": "2026-12-24",
-"count": 9880,
+"count": 8461,
 "kinds": {
-"preprint": 5222,
-"paper": 3121,
-"report": 797,
-"thesis": 740
+"preprint": 5097,
+"paper": 2227,
+"report": 777,
+"thesis": 360
 },
 "sources": {
-"Zenodo": 5312,
-"arXiv": 1310,
-"PhilArchive": 1088,
-"DataCite": 872,
+"Zenodo": 5240,
+"arXiv": 1485,
 "Research Square": 702,
+"DataCite": 384,
 "Preprints.org": 197,
+"PhilArchive": 91,
 "Copernicus GmbH": 48,
 "Psychopharmacology Institute": 45,
-"HAL": 43,
 "American Association for Cancer Research (AACR)": 34,
-"IACR ePrint": 31,
 "ChemRxiv": 30,
+"IACR ePrint": 29,
 "Recognition Physics Research Institute": 22,
 "The Conversation Media Group Ltd": 22,
 "PsyArXiv": 21,
 "EarthArXiv": 14,
 "NPG Publishing": 10,
+"JMIR Publications Inc.": 9,
 "Front Matter": 7,
 "Mongabay": 7,
 "Polygence": 7,
@@ -415,7 +474,6 @@
 "Springer Science and Business Media LLC": 3,
 "American Diabetes Association": 3,
 "University of Ottawa Library": 3,
-"JMIR Publications Inc.": 3,
 "Office of Scientific and Technical Information (OSTI)": 3,
 "OSF Preprints": 2,
 "Geological Society of America": 2,
@@ -427,13 +485,15 @@
 "East Asia Forum": 2,
 "Shenzhen Medical Academy of Research and Translation": 1,
 "CarbonPlan": 1,
-"Ættila Journals": 1
+"Ættila Journals": 1,
+"eLife Sciences Publications, Ltd": 1
 },
 "errors": [
+"hal",
 "openalex_theses",
 "openalex_reports"
 ],
-"generated": "2026-12-28T17:34:09Z"
+"generated": "2027-01-01T16:21:50Z"
 },
 {
 "date": "2026-12-23",
